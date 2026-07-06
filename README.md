@@ -22,3 +22,10 @@
    pip install -r requirements.txt
 
    Este programa se ha realizado bajo licencia MIT
+
+👤 Autor
+    pelloweb
+
+🔎 Nota de transparencia
+    Este concepto se ha elaborado con asistencia de sistemas de IA para análisis y estructuración.
+
